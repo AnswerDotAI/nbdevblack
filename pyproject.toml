@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbdevblack"
+dynamic = ["version"]
+description = "Black formatter extension for nbdev export"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "Jeremy Howard", email = "info@fast.ai"}]
+keywords = ["nbdev", "black", "formatter"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: Apache Software License",
+]
+dependencies = ["black"]
+
+[project.urls]
+Repository = "https://github.com/AnswerDotAI/nbdevblack"
+
+[tool.setuptools.dynamic]
+version = {attr = "nbdevblack.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["nbdevblack"]
+
+[tool.nbdev]
+export_procs = ["nbdevblack:black_format"]
+
+[tool.black]
+line-length = 100
+
