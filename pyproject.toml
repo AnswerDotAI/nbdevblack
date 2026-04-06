@@ -28,6 +28,7 @@ version = {attr = "nbdevblack.__version__"}
 include = ["nbdevblack"]
 
 [tool.nbdev]
+allowed_metadata_keys = ['solveit_dialog_mode', 'solveit_ver']
 export_procs = ["nbdevblack:black_format"]
 
 [tool.black]
