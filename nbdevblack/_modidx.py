@@ -5,5 +5,4 @@ d = { 'settings': { 'branch': 'main',
                 'doc_host': '',
                 'git_url': 'https://github.com/AnswerDotAI/nbdevblack',
                 'lib_path': 'nbdevblack'},
-  'syms': { 'nbdevblack.core': { 'nbdevblack.core.foo': ('core.html#foo', 'nbdevblack/core.py'),
-                                 'nbdevblack.core.some_function': ('core.html#some_function', 'nbdevblack/core.py')}}}
+  'syms': {'nbdevblack.core': {'nbdevblack.core.black_format': ('core.html#black_format', 'nbdevblack/core.py')}}}
