@@ -35,3 +35,6 @@ export_procs = ["nbdevblack:black_format"]
 [tool.black]
 line-length = 100
 
+
+[tool.chkstyle]
+skip_paths = ["_modidx.py"]
